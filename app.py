@@ -11,7 +11,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🛒 Hybrid E-commerce Chatbot")
+st.title("MY PERSONAL CHATBOT")
 
 # --------------------------------------------------
 # Initialize session state

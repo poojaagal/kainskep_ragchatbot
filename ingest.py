@@ -8,7 +8,7 @@ except ImportError:
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_community.vectorstores import Chroma
 
-df = pd.read_csv("ecommerce_data.csv")
+df = pd.read_csv("sales_data.csv")
 
 documents = []
 for _, row in df.iterrows():
